@@ -194,7 +194,9 @@ A néprajz a tizenkilencedik század vége óta kulturális területekre osztja 
 
 Lombos erdő, sok eső, hideg tél. Az irokéz nyelvű népek nagy, cölöppel védett falvakban éltek, a nők földjein kukorica, bab és tök nőtt. Az algonkin nyelvű szomszédok, köztük az ojibwék, a lenapék és a wampanoagok a mozgékonyabb életet választották: tavasszal juharcukrot főztek, nyáron halásztak és kertet műveltek, ősszel vadrizst arattak, télen kisebb csoportokban vadásztak.
 
-#keppar(("/03_KEPEK_RENDEREK/fotok/kenu.jpg", 89.6mm, "2.2", [Ojibwe nyírkéreg kenu, Minnesota, 1910 körül. Két ember a vállán viszi át a vízválasztón, és kéreggel, gyantával az erdőben javítható.]), ("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 31.4mm, "2.3", [Ojibwe tábor, Paul Kane festménye, 1840-⁠es évek.]))
+#kep("/03_KEPEK_RENDEREK/fotok/kenu.jpg", 101.4mm, "2.2", [Ojibwe nyírkéreg kenu, Minnesota, 1910 körül. Két ember a vállán viszi át a vízválasztón, és kéreggel, gyantával az erdőben javítható.])
+
+#kep("/03_KEPEK_RENDEREK/fotok/kane.jpg", 126.0mm, "2.3", [Ojibwe tábor, Paul Kane festménye, 1840-⁠es évek.])
 
 == Délkelet
 
@@ -352,7 +354,7 @@ A sírokba obszidián került a Yellowstone vidékéről, cápafog és kagyló a
 
 A csúcson tíz-húsz ezer ember élhetett benne~#hiv(53). Ennyien Londonban is csak valamivel többen laktak akkor. A mai Egyesült Államok területén egyetlen város sem lett nála nagyobb egészen a tizennyolcadik század végéig.
 
-#kepalvo("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 78.0mm, "5.6", [Rekonstrukció: Cahokia nagy tere és a Szerzetesek halma egy nyári reggelen, 1100 körül.])
+#kep("/03_KEPEK_RENDEREK/kesz/cahokia.jpg", 126mm, "5.6", [Rekonstrukció: Cahokia nagy tere, a Szerzetesek halma és a cölöpfal 1200 körül, madártávlatból.], vag: 81mm)
 
 A 72-⁠es halom alatt egy férfi feküdt húszezer kagylógyöngyből kirakott, madár formájú leplen. Körülötte más sírok, köztük több tucat fiatal nőé, akiket egyszerre temettek el, minden jel szerint áldozatként. Cahokia nem volt békés paradicsom. Rangsorolt város volt, hatalommal és erőszakkal, ahogy a világ más korai városai is.
 
@@ -442,7 +444,7 @@ A szövetség alapja a #emph[Kaianere’kó:wa], a Nagy Törvény, amelyet szób
 
 A tanácsban hagyomány szerint ötven főnök ül. Mindegyiket egy nemzetség legidősebb asszonya, a nemzetséganya jelöli, és ő is hívja vissza, ha háromszori figyelmeztetés után sem viselkedik méltóan. A döntés egyhangú: ha valaki nem ért egyet, tovább beszélnek. A nők szavazata tehát nem kedvesség volt, hanem alkotmányos rend, évszázadokkal azelőtt, hogy bármelyik európai országban felmerült volna.
 
-#kepalvo("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 78.0mm, "7.3", [Wakerahkáhtste Louise McDonald Herne (középen), a mohawk nemzet medve nemzetségének anyja, egy 2024-⁠es washingtoni béketalálkozón.])
+#kep("/03_KEPEK_RENDEREK/fotok/nemzetseganya.jpg", 126.0mm, "7.3", [Wakerahkáhtste Louise McDonald Herne (középen), a mohawk nemzet medve nemzetségének anyja, egy 2024-⁠es washingtoni béketalálkozón.])
 
 == Mikor kezdődött
 
@@ -452,7 +454,7 @@ A hagyomány szerint a senecák akkor csatlakoztak, amikor a nap elsötétült a
 
 Egy hosszúház húsz-negyven méteres volt, néha hatvannál is több. Meghajlított fiatal fákból készült a váza, szilfakéreg a burkolata. Középen folyosó futott, tűzhelyek sorával, és minden tűznél két család élt, egymással szemben. A ház az asszonyoké volt. Ha egy férfi megnősült, ő költözött a felesége anyjának házába, és a gyerekek az anya nemzetségébe tartoztak: a medvéhez, a farkashoz, a teknőshöz vagy másikhoz.
 
-#kepalvo("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 78.0mm, "7.4", [Rekonstrukció: hosszúházas falu cölöpfallal, kukoricaföldekkel, kora ősszel.])
+#kep("/03_KEPEK_RENDEREK/kesz/hosszuhaz.jpg", 126mm, "7.4", [Rekonstrukció: hosszúházas falu cölöpfallal, kukoricaföldekkel, kora ősszel.], vag: 81mm)
 
 #kep("/02_ILLUSZTRACIOK/hosszuhaz.svg", 126.0mm, "7.5", [Hosszúház belseje felülnézetben és metszetben.])
 
@@ -542,7 +544,7 @@ Az éremnek volt másik oldala. A ló vagyon volt, a vagyon pedig egyenlőtlens�
 
 A comanche-ok a hegyekből jöttek le a déli síkságra 1700 körül. Száz évvel később ők szabták meg, ki kereskedhet Texas és Új-Mexikó között. Lovat neveltek és raboltak, bölényt vadásztak, foglyokat ejtettek és adtak el, és több ezer embert fogadtak be. Spanyol kormányzók ajándékokkal vásárolták meg a békéjüket. 1786 februárjában Ecueracapa, akit Vasingnek is hívtak, ünnepélyesen bevonult Santa Fébe Juan Bautista de Anza kormányzóhoz. Spanyol zászlót és szablyát kapott, a népe pedig piacot Pecosban és Taosban. A békét Új-Mexikóban nagyjából harmincöt éven át mindkét fél megtartotta, amíg a spanyol uralom tartott~#hiv(48). Egy történész egyenesen birodalomnak nevezi, amit felépítettek~#hiv(30).
 
-#kepalvo("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 78.0mm, "9.4", [Ako comanche harcos a lovával, 1892.])
+#kep("/03_KEPEK_RENDEREK/fotok/comanche.jpg", 126.0mm, "9.4", [Ako comanche harcos a lovával, 1892.])
 
 == Lakota Amerika
 
@@ -607,7 +609,7 @@ A nagyjából tizenhatezer emberből a táborokban, az úton és közvetlenül u
 
 A choctaw-k 1831 telén mentek, elsőként. Franciaországból Alexis de Tocqueville látta őket átkelni a Mississippin, a jégzajlásban, újszülöttekkel és haldoklókkal, és azt írta, a sokaságban senki nem sírt, senki nem panaszkodott. A creekeket láncra verve is hajtották. A seminolék Floridában mocsári háborút vívtak; Osceolát fehér zászló alatt fogták el. Néhány száz seminole soha nem adta meg magát, az utódaik ma is a félszigeten élnek.
 
-#keppar(("/03_KEPEK_RENDEREK/fotok/osceola.jpg", 66.8mm, "10.6", [Osceola, George Catlin festménye, 1838. Néhány nappal később meghalt a fogságban.]), ("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 54.2mm, "10.7", [John Ross, a cherokee nemzet választott főnöke, aki élete végéig perelte a kitelepítést.]))
+#keppar(("/03_KEPEK_RENDEREK/fotok/osceola.jpg", 56.9mm, "10.6", [Osceola, George Catlin festménye, 1838. Néhány nappal később meghalt a fogságban.]), ("/03_KEPEK_RENDEREK/fotok/johnross.jpg", 64.1mm, "10.7", [John Ross, a cherokee nemzet főnöke 1828-⁠tól 1866-⁠ig. Washingtonban évekig küzdött a kitelepítés ellen.]))
 
 Összesen nyolcvan-százezer embert űztek nyugatra az 1830-⁠as években és utána, és közülük sok ezren haltak meg~#hiv(52).
 
@@ -689,7 +691,7 @@ Két héttel később, december 29-⁠én a hetedik lovasezred a Wounded Knee pa
 #fejezet(12, "Az elvett gyerekek", [Amikor a fegyverek elhallgattak, a föld és az iskola következett. A föld kisebb lett, az iskola pedig messze volt.], c: voros)
 Luther Standing Bear lakota fiú volt, amikor 1879-⁠ben a vonat Carlisle-ba, Pennsylvaniába vitte. Azt hitte, meghalni megy, és bátran akart. Az iskolában egy tábla állt, tele jelekkel. Azt mondták, bökjön rá az egyikre. Így lett Luther. Másnap levágták a haját. A lakotáknál a hajat gyászban vágják le.
 
-Az iskola 39 éve alatt több mint tízezer gyerek fordult meg benne, és legalább 232 meghalt ott~#hiv(11).
+Az iskola 39 éve alatt legalább 7800 gyerek fordult meg benne, régebbi munkák tízezret is írnak. Legalább 232 meghalt ott~#hiv(11).
 
 #keppar(("/03_KEPEK_RENDEREK/fotok/carlisle.jpg", 63.6mm, "12.1", [Chiricahua apacs gyerekek a carlisle-i iskolába érkezésük napján, 1886-⁠ban.]), ("/03_KEPEK_RENDEREK/fotok/tomtorlino.jpg", 57.4mm, "12.2", [Ugyanez a csoport négy hónappal később. Az iskola az ilyen képpárokkal reklámozta magát.]))
 
@@ -746,7 +748,7 @@ A háború végére mintegy négyszázan szolgáltak. Olyan iskolákból jöttek
 
 == Alcatraz és Wounded Knee
 
-1969\. november 20-⁠án hajnalban nyolcvankilenc fiatal csónakkal átkelt a San Francisco-i öböl elhagyott börtönszigetére. Bejelentették, hogy megveszik huszonnégy dollárért, üveggyöngyben és piros vászonban. A foglalás tizenkilenc hónapig tartott, és egy nemzedéket ébresztett fel.
+1969\. november 20-⁠án nyolcvankilenc ember, többségük diák, csónakkal átkelt a San Francisco-i öböl elhagyott börtönszigetére. Bejelentették, hogy megveszik huszonnégy dollárért, üveggyöngyben és piros vászonban. A foglalás tizenkilenc hónapig tartott, és egy nemzedéket ébresztett fel.
 
 #kep("/03_KEPEK_RENDEREK/fotok/alcatraz.jpg", 88.5mm, "13.2", [Alcatraz, az 1969–71-⁠es foglalás felirataival.])
 
@@ -770,7 +772,7 @@ A Klamath folyón viszont a gátak mentek el. Négyet bontottak le 2023 és 2024
 
 2021-⁠ben Deb Haaland, a Laguna Pueblo polgára lett a belügyminiszter: annak a minisztériumnak az élén állt, amely egykor az iskolákat fenntartotta. A bölények száma a törzsi csordákban meghaladta a huszonötezret, 2025-⁠ben több mint ezerötszáz állat költözött haza~#hiv(33).
 
-#keppar(("/03_KEPEK_RENDEREK/fotok/haaland.jpg", 60.5mm, "13.4", [Deb Haaland, a Laguna Pueblo polgára, az első őslakos amerikai miniszter.]), ("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 60.5mm, "13.5", [Cheyenne békefőnökök egy oklahomai felvonuláson. A tolldísz itt tisztség, nem jelmez.]))
+#keppar(("/03_KEPEK_RENDEREK/fotok/haaland.jpg", 37.6mm, "13.4", [Deb Haaland, a Laguna Pueblo polgára, az első őslakos amerikai miniszter.]), ("/03_KEPEK_RENDEREK/fotok/polgarok.jpg", 83.4mm, "13.5", [Cheyenne békefőnökök egy oklahomai felvonuláson. A tolldísz itt tisztség, nem jelmez.]))
 
 A gondok közben valódiak. A várható élettartam a legalacsonyabb az összes népcsoport közül. A navahó háztartások jelentős részében nincs vezetékes víz. Őslakos nőket az átlagnál sokkal gyakrabban ér erőszak, és az eltűnéseket hiányosan rögzítik. A kaszinókról híres jövedelem erősen egyenetlen: néhány nagyváros melletti nemzeté óriási, a távoli rezervátumoké gyakran semmi.
 
@@ -1029,19 +1031,21 @@ A navahó hogán ma nyolcszögletű rönkház, a régi alak három villás rúdr
 
 Az északnyugati parton a cédrusfából fémszerszám nélkül is lehetett deszkát hasítani, élő fáról, úgy, hogy a fa megmaradt. A ház nagyobb volt, mint sok korabeli európai templom, tizenöt-húsz méter széles, benne négy-hat család, rang szerint, legbelül a főnök. A homlokzat a család arca.
 
-#kepalvo("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 78.0mm, "18.6", [Rekonstrukció: cédrusdeszka házak és oszlopok az esőerdő szélén, borús reggelen.])
+#kep("/03_KEPEK_RENDEREK/kesz/deszkahaz.jpg", 126mm, "18.6", [Rekonstrukció: cédrusdeszka házak és oszlopok az esőerdő szélén, borús reggelen.], vag: 81mm)
 
 == Wigwam
 
 Az algonkin népek kupolája meghajlított fiatal fákból és nyírkéregből készült. Költözéskor a vázat otthagyták, a kérget tekercsben vitték. A #emph[wigwam] egyszerűen házat jelent.
 
-#keppar(("/03_KEPEK_RENDEREK/fotok/wigwam.jpg", 82.6mm, "18.7", [Ojibwe kéregház Grand Portage-ban, Eastman Johnson festménye, 1857.]), ("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 38.4mm, "18.8", [Apacs asszonyok egy vászonnal fedett kunyhó, wickiup előtt, Arizona, 1880-⁠as évek.]))
+#kep("/03_KEPEK_RENDEREK/fotok/wigwam.jpg", 123.4mm, "18.7", [Ojibwe kéregház Grand Portage-ban, Eastman Johnson festménye, 1857.])
+
+#kep("/03_KEPEK_RENDEREK/fotok/apacsok.jpg", 126mm, "18.8", [Apacs asszonyok egy vászonnal fedett kunyhó, wickiup előtt, Arizona, 1880-⁠as évek.], vag: 81mm)
 
 == Iglu
 
 Az inuitok nagy része soha nem lakott benne egész évben. Kanada középső sarkvidékén téli vadászszállás volt, tömör szélfútta hóból, csigavonalban rakva, hogy sose dőljön be. Belül a fekvőhely magasabban van, mint a bejárat, így a hideg levegő lefolyik róla. Kint mínusz negyven, bent fagypont körül. Másutt kőből, gyepből, bálnacsontból építettek.
 
-#kepalvo("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 78.0mm, "18.9", [Rekonstrukció: iglu este, belülről olajmécses világítja meg.])
+#kep("/03_KEPEK_RENDEREK/kesz/iglu.jpg", 126mm, "18.9", [Rekonstrukció: iglu este, belülről olajmécses világítja meg.], vag: 81mm)
 
 == Mai házak
 
@@ -1082,7 +1086,7 @@ A Makah nép Washington állam csücskében nyolcfős cédruskenuval ment ki sz�
 
 1855-⁠ös szerződésük kimondja a bálnavadászat jogát. 1999-⁠ben, hetven év szünet után, elejtettek egyet. A világ egyik fele ünnepelt, a másik halálos fenyegetéseket küldött.
 
-#kepalvo("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 78.0mm, "19.5", [Rekonstrukció: nyírkéreg kenu hajnali ködben, a Felső-tó egyik öblében.])
+#kep("/03_KEPEK_RENDEREK/kesz/kenu.jpg", 126mm, "19.5", [Rekonstrukció: nyírkéreg kenu hajnali ködben, a Felső-tó egyik öblében.], vag: 81mm)
 
 #kep("/03_KEPEK_RENDEREK/fotok/kajak.jpg", 126.0mm, "19.6", [Grönlandi inuit vadász kajakban, szigonnyal, 2006.])
 
@@ -1103,7 +1107,7 @@ A híres „indián sült kenyér” viszont fiatal. A navahók Bosque Redondób
 
 A navahók a szövést a hagyomány szerint Pókasszonytól tanulták, a történészek szerint a pueblo férfiaktól, valószínűleg a tizenhetedik században. A kettő nem zárja ki egymást. A keret függőleges, a szövő a földön ül előtte, és rajz nélkül dolgozik. A régi vezéri takarót olyan sűrűre verték, hogy nem eresztette át az esőt, és száz bölénybőrt adtak érte. A vasúttal jöttek a turisták, és a takaróból szőnyeg lett.
 
-#keppar(("/03_KEPEK_RENDEREK/fotok/navaho.jpg", 76.4mm, "20.1", [Navahó úgynevezett főnöki takaró, 19. század. Messzi síksági népek is lovakat adtak érte.]), ("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 44.6mm, "20.2", [Navahó juhnyáj, Edward S. Curtis felvétele, 1904. A gyapjúval kezdődik a szőttes.]))
+#keppar(("/03_KEPEK_RENDEREK/fotok/navaho.jpg", 56.3mm, "20.1", [Navahó úgynevezett főnöki takaró, 19. század. Messzi síksági népek is lovakat adtak érte.]), ("/03_KEPEK_RENDEREK/fotok/juhnyaj.jpg", 64.7mm, "20.2", [Navahó juhnyáj, Edward S. Curtis felvétele, 1904. A gyapjúval kezdődik a szőttes.]))
 
 A szélen sokszor egy vékony szál fut ki a keretből. A #emph[szellem útjának] hívják: a szövő így hagyja, hogy a figyelme kijöjjön a munkából, és legyen ereje a következőhöz.
 
@@ -1115,7 +1119,7 @@ A szélen sokszor egy vékony szál fut ki a keretből. A #emph[szellem útjána
 
 Maria sokáig nem írta alá a munkáit, aztán a falubeliek edényeit is szignálta, hogy azokat is jobban megfizessék. Az első hopi, aki múzeumi hírnevet szerzett, Nampeyo volt, ő háromszáz évvel korábbi cserepekről tanult.
 
-#keppar(("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 46.0mm, "20.4", [Nampeyo magtartó edénye, 1905 körül. A mintát ősi cserepekről tanulta.]), ("/03_KEPEK_RENDEREK/fotok/nampeyo.jpg", 75.0mm, "20.5", [Nampeyo, hopi-tewa fazekas a munkáival, 1900 körül.]))
+#keppar(("/03_KEPEK_RENDEREK/fotok/nampeyo2.jpg", 62.3mm, "20.4", [Nampeyo magtartó edénye, 1905 körül. A mintát ősi cserepekről tanulta.]), ("/03_KEPEK_RENDEREK/fotok/nampeyo.jpg", 58.7mm, "20.5", [Nampeyo, hopi-tewa fazekas a munkáival, 1900 körül.]))
 
 == Tüske és gyöngy
 
@@ -1143,7 +1147,9 @@ Egyetlen nagy nyírfa kérgét kora nyáron le lehet fejteni egy darabban. A fö
 
 A sarkvidéki kajak ennél is személyesebb: a gazdája testméretéhez készült, karnyújtásban és araszban mérve.
 
-#keppar(("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 38.5mm, "20.11", [Haida kenu ünnepi úton. Egyetlen óriás cédrusból faragják.]), ("/03_KEPEK_RENDEREK/fotok/kosar.jpg", 82.5mm, "20.12", [Pomo szertartási kosár Kaliforniából, 1905-⁠ös gyűjtésből. A legszorosabb darabok a vizet is megtartották.]))
+#kep("/03_KEPEK_RENDEREK/fotok/haidakenu.jpg", 126mm, "20.11", [Haida kenu ünnepi úton. Egyetlen óriás cédrusból faragják.], vag: 81mm)
+
+#kep("/03_KEPEK_RENDEREK/fotok/kosar.jpg", 126mm, "20.12", [Pomo szertartási kosár Kaliforniából, 1905-⁠ös gyűjtésből. A legszorosabb darabok a vizet is megtartották.], vag: 81mm)
 
 == Magasépítők
 
@@ -1174,7 +1180,7 @@ A haudenosaunee, navahó, hopi, cherokee, tlingit és sok más népnél a leszá
 
 A szerepek sokfélék voltak. Több nép külön szóval nevezi azt, aki férfi testben női vagy nő testben férfi munkát vállalt, illetve harmadik helyet foglalt el a kettő között; a zuni We’wha, neves fazekas és szövő, 1886-⁠ban az elnökkel is találkozott Washingtonban. Harcoló asszonyok is voltak. A cheyenne Buffalo Calf Road Woman a Rosebud-csatában kivágtatott a lelőtt lovú bátyjáért, és a cheyenne-ek azóta úgy hívják a napot: amikor a lány megmentette a fivérét.
 
-#keppar(("/03_KEPEK_RENDEREK/fotok/picotte.jpg", 74.1mm, "21.3", [Susan La Flesche Picotte omaha orvos, az első őslakos nő orvosi diplomával, 1889-⁠ben.]), ("/03_KEPEK_RENDEREK/kesz/boritokep.jpg", 46.9mm, "21.4", [Költöző asszonyok a síkságon, Charles M. Russell festménye, 1898.]))
+#keppar(("/03_KEPEK_RENDEREK/fotok/picotte.jpg", 49.5mm, "21.3", [Susan La Flesche Picotte omaha orvos, az első őslakos nő orvosi diplomával, 1889-⁠ben.]), ("/03_KEPEK_RENDEREK/fotok/koltozes.jpg", 71.5mm, "21.4", [Költöző asszonyok a síkságon, Charles M. Russell festménye, 1898.]))
 
 == Játék
 
@@ -1356,7 +1362,7 @@ Visszakerülhet-e a föld? Néhol már megtörtént. Kaliforniában a yurok nép
 
 Mit kezdjünk mi, akik messziről olvassuk ezt? Talán elég, ha legközelebb, amikor az indián szót halljuk, nem egy lovas árnyképe jut eszünkbe a naplementében, hanem egy kérdés: melyik nemzetből?
 
-#kepalvo("/03_KEPEK_RENDEREK/kesz/cimkep.jpg", 78.0mm, "25.2", [Rekonstrukció: tábor a síkságon, este. A sátrakat belülről a tűz világítja meg.])
+#kep("/03_KEPEK_RENDEREK/kesz/cimkep.jpg", 126mm, "25.2", [Rekonstrukció: tábor a síkságon, este. A sátrakat belülről a tűz világítja meg.], vag: 81mm)
 
 Lakotául a búcsúzásra nincs külön szó. Azt mondják, #emph[tókša akhé], vagyis nemsokára megint.
 
@@ -1685,7 +1691,7 @@ Lakotául a búcsúzásra nincs külön szó. Azt mondják, #emph[tókša akhé]
 #regi([6.3], [Mesa Verde black-on-white mug, San Juan Anasazi, Whiskers Ruin, Utah, 1200–1300 AD, ceramic, paint – Natural History Museum of Utah – DSC07407, Daderot, CC0, közkincsnek ajánlva. #link("https://commons.wikimedia.org/wiki/File:Mesa_Verde_black-on-white_mug,_San_Juan_Anasazi,_Whiskers_Ruin,_Utah,_1200-1300_AD,_ceramic,_paint_-_Natural_History_Museum_of_Utah_-_DSC07407.JPG")[#box[Commons-oldal]]])
 #regi([6.4], [Cliff Palace, Mesa Verde Park, Colorado, US (36), Bubba73, CC BY-SA 3.0. #link("https://commons.wikimedia.org/wiki/File:Cliff_Palace,_Mesa_Verde_Park,_Colorado,_US_(36).jpg")[#box[Commons-oldal]]])
 #regi([6.6], [Taos Pueblo 2017–05–05, John Mackenzie Burke, CC BY-SA 4.0. #link("https://commons.wikimedia.org/wiki/File:Taos_Pueblo_2017-05-05.jpg")[#box[Commons-oldal]]])
-#regi([6.7], [Bandelier Kiva, ismeretlen szerző, közkincs. #link("https://commons.wikimedia.org/wiki/File:Bandelier_Kiva.jpg")[#box[Commons-oldal]]])
+#regi([6.7], [Bandelier Kiva, Ish ishwar, közkincs. #link("https://commons.wikimedia.org/wiki/File:Bandelier_Kiva.jpg")[#box[Commons-oldal]]])
 #regi([6.8], [Casas Grandes Macaw Pens, DiSchamelrider, CC0, közkincsnek ajánlva. #link("https://commons.wikimedia.org/wiki/File:Casas_Grandes_Macaw_Pens.JPG")[#box[Commons-oldal]]])
 #regi([7.1], [Hiawatha Wampum Belt (1909) (14779431751), Internet Archive Book Images, No restrictions. #link("https://commons.wikimedia.org/wiki/File:Hiawatha_Wampum_Belt_(1909)_(14779431751).jpg")[#box[Commons-oldal]]])
 #regi([7.3], [2024 First Global Summit on Indigenous Peacebuilding – 54057315515, U.S. Institute of Peace, CC BY 2.0. #link("https://commons.wikimedia.org/wiki/File:2024_First_Global_Summit_on_Indigenous_Peacebuilding_-_54057315515.jpg")[#box[Commons-oldal]]])
@@ -1737,7 +1743,7 @@ Lakotául a búcsúzásra nincs külön szó. Azt mondják, #emph[tókša akhé]
 #regi([19.1], [Head-Smashed-In Buffalo Jump-27527–2, Ken Thomas, közkincs. #link("https://commons.wikimedia.org/wiki/File:Head-Smashed-In_Buffalo_Jump-27527-2.jpg")[#box[Commons-oldal]]])
 #regi([19.3], [Celilo Falls Lee, Russell Lee, közkincs. #link("https://commons.wikimedia.org/wiki/File:Celilo_Falls_Lee.jpg")[#box[Commons-oldal]]])
 #regi([19.6], [Greenland kayak seal hunter 2006, Ville Miettinen, CC BY 2.0. #link("https://commons.wikimedia.org/wiki/File:Greenland_kayak_seal_hunter_2006.jpg")[#box[Commons-oldal]]])
-#regi([19.7], [Frybread taco, ismeretlen szerző, CC BY-SA 3.0. #link("https://commons.wikimedia.org/wiki/File:Frybread_taco.jpg")[#box[Commons-oldal]]])
+#regi([19.7], [Frybread taco, Gentgeen, CC BY-SA 3.0. #link("https://commons.wikimedia.org/wiki/File:Frybread_taco.jpg")[#box[Commons-oldal]]])
 #regi([20.1], [Chief’s blanket MET DP-17954–001, ismeretlen navahó szövő, Metropolitan Museum of Art, CC0, közkincsnek ajánlva. #link("https://commons.wikimedia.org/wiki/File:Chief%27s_blanket_MET_DP-17954-001.jpg")[#box[Commons-oldal]]])
 #regi([20.2], [Navajo flocks, Edward S. Curtis, közkincs. #link("https://commons.wikimedia.org/wiki/File:Navajo_flocks.jpg")[#box[Commons-oldal]]])
 #regi([20.3], [Maria Martinez pot, Cullen328, CC BY-SA 3.0. #link("https://commons.wikimedia.org/wiki/File:Maria_Martinez_pot.jpg")[#box[Commons-oldal]]])
@@ -1794,7 +1800,7 @@ Black Elk, Fekete Jávorszarvas 92, 97, 157
 
 Bodmer, Karl 56, 59, 133
 
-Bölény 29, 54–55, 59, 66, 68–71, 73, 81, 89–90, 93, 98, 101, 104, 106, 112–113, 115, 117–119, 150, 158
+Bölény 29, 54–55, 59, 66, 68–71, 73, 81, 89–90, 93, 98, 101, 104, 106, 112–113, 115, 117–118, 150, 158
 
 Borvendég Deszkáss Sándor 140, 142
 
@@ -1806,7 +1812,7 @@ Carlisle, iskola 74, 158
 
 Catlin, George 56, 65, 129, 133–134
 
-Celilo-zuhatag 112, 114, 118, 150
+Celilo-zuhatag 112, 114, 117, 150
 
 Chaco 37, 39, 41, 43, 149, 158
 
@@ -1826,7 +1832,7 @@ Creek (muscogee) 15, 63, 80, 152, 155
 
 Csínytevő 89–91
 
-Curtis, Edward S. 71–72, 107, 120, 133–134, 137
+Curtis, Edward S. 71–72, 107, 118, 133–134, 137
 
 Custer, George 67–68
 
@@ -1836,7 +1842,7 @@ Deer, Ada 79, 157
 
 Deloria, Ella és Vine 135, 142, 157
 
-Dene 18, 20, 23, 85, 87, 153
+Dene 19–20, 23, 84, 87, 153
 
 Eastman, Charles (Ohiyesa) 110, 126, 157
 
@@ -1850,13 +1856,13 @@ Geronimo (Goyaałé) 71–72, 150, 156
 
 Haaland, Deb 81–82, 151, 155, 157
 
-Haida 18, 88–89, 124, 153, 158
+Haida 19, 88–89, 123, 153, 158
 
 Halmok 26, 31–33, 36, 158
 
-Haudenosaunee, irokéz szövetség 15, 24, 26–27, 47, 49, 76, 85, 88, 99, 126, 128–129, 149–150, 152, 156, 159–160
+Haudenosaunee, irokéz szövetség 15, 24, 26–27, 48–49, 77, 85, 88, 99, 126, 128–129, 149–150, 152, 156, 159–160
 
-Head-Smashed-In 112–113, 118, 158
+Head-Smashed-In 112–113, 117, 158
 
 Hiawatha 44–45, 100, 156
 
@@ -1868,11 +1874,11 @@ Hogán 92, 104–105, 107–109, 111, 159
 
 Hopewell 32–33, 149, 158
 
-Hopi 12, 17, 24, 41, 65, 85, 91, 94–97, 108, 119, 121, 126–127, 143, 153, 157, 159
+Hopi 12, 17, 24, 41, 65, 85, 91, 94–97, 108, 119–120, 126–127, 143, 153, 157, 159
 
 Hosszúház 30, 44–49, 111, 159–160
 
-Inuit 12–13, 18–19, 23, 85, 110–111, 117, 153
+Inuit 12–13, 19–20, 23, 85, 109, 111, 116, 153
 
 Ishi 135, 150
 
@@ -1884,7 +1890,7 @@ József főnök 70–71, 73, 156
 
 Karl May 138, 140, 142
 
-Kenu 16, 94, 116, 121, 123–124, 139
+Kenu 16, 94, 116, 122–123, 139
 
 Kígyóhalom 34, 36, 158
 
@@ -1896,37 +1902,37 @@ Kódbeszélők 79, 150
 
 Könnyek útja 30, 60–61, 63, 65, 80
 
-Krí 12, 18, 84, 96, 146, 152
+Krí 12, 19, 84, 96, 146, 152
 
-Kukorica 15, 18, 26–29, 40, 46–47, 50, 52, 58, 70, 90, 106, 115, 149, 159
+Kukorica 15, 17, 26–29, 40, 46–47, 50, 52, 57, 70, 90, 106, 115, 149, 159
 
-Kutya 19, 54, 121, 125, 136
+Kutya 19, 54, 122, 125, 136
 
-Kvakvakaʼwakv 18, 76–77, 133, 153
+Kvakvakaʼwakv 19, 76, 133, 153
 
-Lakota, dakota (sziú) 9, 12, 17–18, 54, 56–57, 59, 66–68, 71–74, 79–82, 85, 89–90, 92, 96, 98, 110–111, 123, 126, 135–136, 141, 143, 145–146, 150, 153, 155–160
+Lakota, dakota (sziú) 9, 12, 17–18, 54, 56–57, 59, 66–68, 71–74, 79–82, 85, 89–90, 92, 96, 98, 109, 111, 121, 126, 135–136, 141, 143, 145–146, 150, 153, 155–160
 
-Lakrossz 48, 128, 131
+Lakrossz 49, 128, 131
 
-Lazac 11, 18, 20, 81–82, 89, 104, 112–113, 115, 117–118
+Lazac 11, 19–20, 81–82, 89, 104, 112–113, 115, 117
 
 Lenape 15, 144, 152, 154
 
 Little Bighorn 67–68, 150, 158
 
-Ló 15, 30, 54–55, 57–59, 67–68, 71, 92, 99, 101, 120, 128, 136, 143, 146, 150, 156
+Ló 15, 30, 54–55, 57, 59, 67–68, 71, 92, 99, 101, 118, 128, 136, 143, 146, 150, 156
 
 Lumbee 13, 151–152
 
 Makah 114, 153, 158
 
-Mandan 17, 58–59, 133, 153
+Mandan 17, 57–59, 133, 153
 
 Mankiller, Wilma 157
 
 Manuelito 70, 156
 
-Martinez, Maria 119–120, 125, 157
+Martinez, Maria 119, 125, 157
 
 McGirt-ítélet 151, 155
 
@@ -1938,27 +1944,27 @@ Métis 12–13
 
 Mimbres 103
 
-Mohawk 44, 46, 49, 85–86, 96, 124–125, 146, 152, 156, 160
+Mohawk 44, 46, 48, 85–86, 96, 123–124, 146, 152, 156, 160
 
-Nampeyo 119, 121, 157
+Nampeyo 119–120, 157
 
-Navahó 13, 17, 20, 29, 41, 65, 70, 72, 78–79, 81–82, 85–87, 89, 92, 107–108, 110, 115, 119–120, 125–126, 146–147, 150, 153, 158–160
+Navahó 13, 17, 20, 29, 41, 65, 70, 72, 78–79, 81–82, 85–87, 89, 92, 107–109, 115, 118, 125–126, 146–147, 150, 153, 158–160
 
 Nemzetséganya 44, 49, 159
 
 Nez perce 70, 150, 153, 156, 160
 
-Ojibwe, anishinaabe 12, 16, 28, 82, 84, 86, 101, 110, 114, 152, 160
+Ojibwe, anishinaabe 12, 16–17, 28, 82, 84, 86, 100, 110, 114, 152, 160
 
-Omaha 36, 128, 153, 157
+Omaha 35, 128, 153, 157
 
 Őrült Ló 67–68, 150, 156
 
-Osage 36, 75, 77, 153
+Osage 35, 76–77, 153
 
 Osceola 63, 65, 156
 
-Ozette 114, 118, 158
+Ozette 114, 117, 158
 
 Paquimé 41–42
 
@@ -1984,7 +1990,7 @@ Powwow 129, 131, 159
 
 Pratt, Richard 74
 
-Pueblo népek 17, 29, 37–41, 43, 52–54, 81–82, 107, 119–120, 125, 149, 153, 157–159
+Pueblo népek 17, 29, 37–41, 43, 52–54, 81–82, 106, 118–119, 125, 149, 153, 157–159
 
 Quanah Parker 156
 
@@ -2000,7 +2006,7 @@ Sequoyah 60, 62, 65, 86, 144, 150, 156
 
 Shawnee 60–61, 152, 156
 
-Shoshone 20, 57–58, 66, 122, 153, 156
+Shoshone 20, 57, 66, 121, 153, 156
 
 South, Stephanie 96
 
@@ -2016,15 +2022,15 @@ Tecumseh 60–61, 150, 156
 
 Téli számlálás 98–99, 103, 144, 159
 
-Thayendanegea (Joseph Brant) 47, 49, 156
+Thayendanegea (Joseph Brant) 48, 156
 
 Thorpe, Jim 128, 130, 150, 157
 
-Tipi 106–107, 111, 128, 139, 159
+Tipi 105–107, 111, 128, 139, 159
 
 Tisquantum (Squanto) 51, 156
 
-Tlingit 18, 88, 123, 126, 135, 153
+Tlingit 19, 88, 122, 126, 135, 153
 
 Tök, bab, három nővér 26
 

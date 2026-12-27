@@ -701,7 +701,7 @@ def cimkep():
 
 def cahokia():
     uj(2000, 1330, 130)
-    eg((0.08, 0.24, 0.7), (0.8, 0.75, 0.66), 0.9)
+    eg((0.05, 0.2, 0.75), (0.62, 0.7, 0.78), 0.9)
     nap(105, 24, 6.2, (1, 0.86, 0.66), 0.5)
     fu_m = anyag("gyep", (0.13, 0.2, 0.045), 0.95, 0.6, 0.03, (0.06, 0.11, 0.02), 0.3)
     ter = anyag("ter", (0.44, 0.31, 0.16), 0.95, 0.6, 0.035, (0.27, 0.24, 0.09), 0.3)
@@ -710,7 +710,9 @@ def cahokia():
     fal = anyag("tapasz", (0.62, 0.5, 0.34), 0.95, 0.4, 0.8, (0.48, 0.37, 0.23), 0.4)
     fa = anyag("fa", (0.27, 0.19, 0.12), 0.9, 0.4, 2)
     halo("fold", [(-3000, -600, -0.1), (3000, -600, -0.1), (3000, 5000, -0.1), (-3000, 5000, -0.1)], [(0, 1, 2, 3)], fu_m)
-    halo("ter", [(-130, -120, 0), (130, -120, 0), (130, 210, 0), (-130, 210, 0)], [(0, 1, 2, 3)], ter)
+    szel = [(-128 + 256 * i / 40, -72) for i in range(40)] + [(128, -72 + 280 * i / 40) for i in range(40)]
+    szel += [(128 - 256 * i / 40, 208) for i in range(40)] + [(-128, 208 - 280 * i / 40) for i in range(40)]
+    halo("ter", [(x + rnd.uniform(-3, 3), y + rnd.uniform(-2.5, 2.5), 0) for x, y in szel], [tuple(range(160))], ter)
 
     def haz(x, y, z, a, b, h, rot=0.0):
         o = [
@@ -743,14 +745,19 @@ def cahokia():
             leszed(csonka(s * (165 - 6 * i), y, 0, a * 1.3, a, a * 0.8, a * 0.6, h, agy), 0.8, 2)
             haz(s * (165 - 6 * i), y, h, a * 0.5, a * 0.3, 7, 0 if i % 2 else 0.05)
     sarga = anyag("kukorica", (0.24, 0.26, 0.05), 0.95, 0.6, 0.5, (0.1, 0.15, 0.03), 0.9)
-    for x, y, a, b, q in ((-300, -190, 90, 60, 0.1), (-190, -215, 80, 55, -0.05), (60, -190, 110, 50, 0.04), (230, -170, 120, 70, -0.08), (-420, -60, 90, 80, 0.2), (380, -40, 90, 90, 0.1)):
+    folt = ((-40, -128, 95, 34, 0.03), (92, -122, 90, 40, -0.04), (-262, 40, 80, 90, 0.05), (-300, 190, 100, 80, -0.05), (268, -60, 90, 70, 0.05), (300, 90, 100, 60, -0.06), (420, 260, 120, 80, 0.08))
+    for x, y, a, b, q in folt:
         for i in range(int(b / 2.4)):
-            o = kocka(0, 0, 0, a, 1.3, 1.9, sarga)
+            o = kocka(0, 0, 0, a, 1.2, rnd.uniform(1.5, 2.1), sarga)
             t = (i - b / 4.8) * 2.4
             o.location, o.rotation_euler = (x - t * math.sin(q), y + t * math.cos(q), 0), (0, 0, q)
-    hely = [(rnd.choice((-1, 1)) * rnd.uniform(212, 560), rnd.uniform(-40, 640)) for _ in range(230)]
-    hely += [(rnd.uniform(-240, 260), rnd.uniform(-150, -95)) for _ in range(34)]
-    hely += [(s * rnd.uniform(100, 185), rnd.uniform(-70, 0)) for s in (-1, 1) for _ in range(9)]
+    hely = []
+    jelolt = [(rnd.choice((-1, 1)) * rnd.uniform(212, 560), rnd.uniform(-60, 640)) for _ in range(420)]
+    jelolt += [(rnd.uniform(-260, 300), rnd.uniform(-190, -92)) for _ in range(120)]
+    jelolt += [(s * rnd.uniform(140, 186), rnd.uniform(-68, -8)) for s in (-1, 1) for _ in range(30)]
+    for x, y in jelolt:  # ne lógjanak egymásba, és ne álljanak a földeken
+        if all(math.hypot(x - u, y - v) > 13 for u, v in hely) and all(abs(x - u) > a / 2 + 7 or abs(y - v) > b / 2 + 7 for u, v, a, b, _ in folt):
+            hely.append((x, y))
     for x, y in hely:
         haz(x, y, 0, rnd.uniform(6, 9), rnd.uniform(4, 6), rnd.uniform(4.5, 6), rnd.uniform(-0.3, 0.3))
     czs = anyag("colop", (0.4, 0.33, 0.24), 0.95, 0.3, 1.2)
@@ -786,8 +793,8 @@ def cahokia():
     erdo(he, lombszin("lomb", (0.08, 0.15, 0.035), (0.03, 0.07, 0.015)), level=1500, lombr=6, mag=14)
     for x, y in ((-62, 355), (240, 200), (-280, 260), (310, 330), (4, 440)):
         fust(x, y, 26 if abs(x) < 70 else 5, 40, 2.6, 0.03, 16)
-    kod_(0, 900, -1, 3000, 1300, 60, 0.00022, (1, 0.94, 0.86))
-    kamera((-150, -235, 78), (22, 165, 0), 27)
+    kod_(0, 900, -1, 3000, 1300, 60, 0.00008, (0.9, 0.95, 1))
+    kamera((-150, -235, 82), (16, 120, -12), 27)
     mentes("cahokia")
 
 
@@ -1092,12 +1099,6 @@ def iglu():
         t = 0.08 + i * 0.12
         rud((2.6 + 0.9 * t, -0.6 + 3 * t, 0.2), (3.4 + 0.9 * t, -0.6 + 3 * t, 0.2), 0.03, fa)
     rud((-1.75, 0.9, 0), (-1.6, 1.0, 1.7), 0.022, fa)
-    ku = [anyag(f"kutya{i}", c, 0.9, 0.4, 8) for i, c in enumerate(((0.24, 0.22, 0.2), (0.5, 0.47, 0.42), (0.07, 0.065, 0.06)))]
-    for i, (x, y, a) in enumerate(((-2.55, 0.2, 0.5), (-3.2, 1.1, 1.6), (2.2, 0.2, 2.4))):
-        gomb(x, y, 0.16, 0.33, ku[i], 1.25, 0.9, 0.62).rotation_euler[2] = a
-        gomb(x + 0.36 * math.cos(a), y + 0.36 * math.sin(a), 0.2, 0.15, ku[i], 1.2, 0.9, 0.85)
-        for d in (-0.07, 0.07):
-            henger(x + 0.36 * math.cos(a) - d * math.sin(a), y + 0.36 * math.sin(a) + d * math.cos(a), 0.28, 0.045, 0.1, ku[i], 0.0, 8)
     kamera((-2.7, -6.2, 1.25), (0.35, 3, 1.25), 30)
     mentes("iglu")
 

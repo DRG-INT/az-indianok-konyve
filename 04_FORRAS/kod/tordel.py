@@ -49,6 +49,8 @@ EGESZ = set(
 )  # ezeket nem vágjuk
 SZERZOK = {  # kézzel ellenőrzött szerzőnevek
     "kenu": "ismeretlen fényképész",
+    "kiva": "Ish ishwar",
+    "lepeny": "Gentgeen",
     "tomtorlino": "John N. Choate műterme",
     "codetalker": "ismeretlen, az amerikai tengerészgyalogság felvétele",
     "carlisle": "John N. Choate",
@@ -444,8 +446,9 @@ CSS = """
 *{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:4rem}
 body{margin:0;background:var(--p);color:var(--t);font:1.16rem/1.62 Alegreya,Georgia,serif;overflow-wrap:break-word;hyphens:auto}
 a{color:var(--k)}h1,h2{font-family:Alegreya,Georgia,serif;line-height:1.12;text-wrap:balance;hyphens:manual}h3,h4,figcaption,table,nav,.hiv,.biz,.sans,button{font-family:"Alegreya Sans",system-ui,sans-serif}
-.bor{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;padding:max(3rem,8vh) 6vw;background:#1a2438 center bottom/cover no-repeat;color:#f6efe1}
-.bor h1{font-size:clamp(3rem,9vw,6.4rem);margin:.4rem 0 .6rem;font-weight:700}.bor p{margin:0;font-size:clamp(1.15rem,2.4vw,1.6rem);max-width:28em}
+.bor{min-height:100svh;display:flex;flex-direction:column;justify-content:flex-start;padding:max(3rem,8vh) 6vw;background:#1c3340 center bottom/cover no-repeat;color:#f6efe1}
+.bor h1{font-size:clamp(3rem,9vw,6.4rem);margin:.4rem 0 .6rem;font-weight:700}.bor p{hyphens:manual;margin:0;font-size:clamp(1.15rem,2.4vw,1.6rem);max-width:28em}
+@media(max-aspect-ratio:1/1){.bor{padding-top:2rem}.bor p:first-child,.bor h1{color:#1c2b36}.bor h1{font-size:clamp(2.6rem,12vw,6.4rem)}.bor h1+p{margin-top:auto}}
 @media(min-aspect-ratio:1/1){.bor{background-size:auto 100%;background-position:right center;justify-content:center;padding-right:calc(72svh + 3vw)}.bor h1{font-size:clamp(2.4rem,min(8vw,calc((94vw - 72svh)/4.6)),6.4rem)}}
 .sav{position:sticky;top:0;z-index:5;background:var(--p);border-bottom:1px solid var(--h);display:flex;gap:.8rem;align-items:center;padding:.4rem 1rem}
 .sav b{font-family:"Alegreya Sans",sans-serif;flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

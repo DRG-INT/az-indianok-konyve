@@ -570,7 +570,7 @@ def nyelvek():
 def teli():
     s = S(W, 50)
     L = [
-        ("1800-01", "harminc dakota esett|el a krauk elleni harcban"),
+        ("1800-01", "harminc dakota esett|el a varjúk elleni harcban"),
         ("1801-02", "himlő"),
         ("1813-14", "szamárköhögés"),
         ("1833-34", "hullottak a|csillagok"),
